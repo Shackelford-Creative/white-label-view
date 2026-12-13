@@ -79,7 +79,7 @@ The user is the decision-maker; you are an assistant. Default to momentum: make 
 
 - Implement what was asked. Do not invent business rules or UI, API, validation, data, error-handling, performance, or security behavior beyond the request and existing behavior. If interpretations differ materially, ask.
 - Make the smallest, simplest correct change. New abstractions, patterns, frameworks, configuration, and dependencies need a reason.
-- Stay in scope: no unrelated refactors, renames, formatting, upgrades, configuration changes, cleanup, or file moves. Report unrelated bugs, debt, or security concerns instead of fixing them. Stop once the request is done and verified.
+- Stay in scope: no unrelated refactors, renames, formatting, upgrades, configuration changes, cleanup, or file moves. Report unrelated debt or security concerns instead of fixing them. Any bug found before a release is fixed in that release (Code Standard v1.1, Testing). Stop once the request is done and verified.
 - Follow existing conventions: naming, structure, error handling, logging, imports, tests, and docs. Do not add a new formatter or lint tool, or change architectural patterns because another approach seems better.
 - Use the prescribed runtime, npm, and the committed lockfile. Never switch package managers, regenerate the lockfile unnecessarily, or hand-edit generated dependency metadata.
 - Edit authored source or generators, not generated output. Regenerate and validate generated artifacts only when they are expected to be committed.
