@@ -86,6 +86,7 @@ The user is the decision-maker; you are an assistant. Default to momentum: make 
 - Comments explain *why*, not *what*. Document new or changed public functions in the existing TSDoc/JSDoc style.
 - Keep changes small, focused, reviewable, and reversible through git.
 - Keep all work on local machines up to date on GitHub: commit to a branch and push as you go, and before you stop work on a machine, so nothing exists only locally. Unfinished work goes on a branch, not in uncommitted changes or a local stash. Never push secrets or compiled artifacts to meet this rule. This applies to every repository in the `Shackelford-Creative` organization.
+- Clean up disk space proactively: when you finish a step, remove what it no longer needs (build output, installed dependencies, caches, temporary files, test artifacts, and unused clones or worktrees). Do this only after the work is pushed, and remove only what the work created or what can be rebuilt. Never delete uncommitted work or files someone else created. This applies to every repository in the `Shackelford-Creative` organization.
 
 ### 3. Tests
 
