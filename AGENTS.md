@@ -85,6 +85,7 @@ The user is the decision-maker; you are an assistant. Default to momentum: make 
 - Edit authored source or generators, not generated output. Regenerate and validate generated artifacts only when they are expected to be committed.
 - Comments explain *why*, not *what*. Document new or changed public functions in the existing TSDoc/JSDoc style.
 - Keep changes small, focused, reviewable, and reversible through git.
+- Keep all work on local machines up to date on GitHub: commit to a branch and push as you go, and before you stop work on a machine, so nothing exists only locally. Unfinished work goes on a branch, not in uncommitted changes or a local stash. Never push secrets or compiled artifacts to meet this rule. This applies to every repository in the `Shackelford-Creative` organization.
 
 ### 3. Tests
 
